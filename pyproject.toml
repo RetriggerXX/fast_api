@@ -1,0 +1,33 @@
+[project]
+name = "fast-api-project"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "RetriggerXX",email = "maksomaks26@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+
+[tool.poetry.dependencies]
+python = "^3.13"
+fastapi = "^0.115.13"
+uvicorn = "^0.34.3"
+pydantic = "^2.11.7"
+sqlalchemy = "^2.0.41"
+alembic = "^1.16.2"
+pytest = "^8.4.1"
+python-dotenv = "^1.1.0"
+pydantic-settings = "^2.10.1"
+asyncpg = "^0.30.0"
+psycopg2-binary = "^2.9.10"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.1"
+
+
+
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
