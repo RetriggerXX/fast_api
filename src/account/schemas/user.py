@@ -1,11 +1,14 @@
+from typing import Optional
+
 from pydantic import BaseModel
-from sqlalchemy.testing.suite.test_reflection import users
+
 
 users = [
     {
         "email": "dasdasd",
         "first_name": "dadsdas",
-        "last_name": "dsada"
+        "last_name": "dsada",
+        "role_id": 2
     }
 ]
 
@@ -13,5 +16,23 @@ class UserListSchema(BaseModel):
     email: str
     first_name: str
     last_name: str
-    is_superuser: bool | None = None
-    is_active: bool | None = None
+    role_id: int
+
+
+class BaseUserSchema(BaseModel):
+    email: str
+    first_name: str
+    last_name: str
+    role_id: int
+
+
+
+class UpdateUserSchema(BaseModel):
+    first_name: str
+    last_name: str
+    role_id: int
+
+
+class CreateUserSchema(BaseUserSchema):
+    pass
+
